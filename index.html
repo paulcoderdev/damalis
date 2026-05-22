@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAMALIS</title>
+    <link rel="icon" type="image/png" href="./images/logos.png">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">hello</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center"width="70"  href="#">
+                <img src="./images/logos.png" alt="Logo" width="70" height="40" class=" me-2"id="logo">
+                <!-- <span class="fw-semibold">Logo</span> -->
+            </a>
+
+            <div class="d-flex align-items-center gap-3 order-2 order-lg-3 ms-3 ms-lg-0 cart-icon-wrapper">
+                <div class="position-relative">
+                    <a href="#" class="text-dark fs-5" id="cart-icon"><i class="bi bi-cart"></i><span id="cart-count" class="badge bg-danger position-absolute" style="top: -8px; right: -8px; display: none;">0</span></a>
+                    <!-- Cart Dropdown -->
+                    <div id="cart-dropdown" class="cart-dropdown">
+                        <div class="cart-dropdown-header">
+                            <h6 class="mb-0">Shopping Cart</h6>
+                            <button type="button" class="btn-close" id="close-cart-dropdown"></button>
+                        </div>
+                        <div id="cart-dropdown-items" class="cart-dropdown-items">
+                            <p class="text-muted text-center py-3">Your cart is empty</p>
+                        </div>
+                        <div class="cart-dropdown-footer">
+                            <div class="d-flex justify-content-between mb-3">
+                                <span>Total:</span>
+                                <span id="dropdown-total" class="fw-bold">$0.00</span>
+                            </div>
+                            <button class="btn btn-primary w-100 btn-sm" id="checkout-btn">View Full Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="navbar-toggler order-3 order-lg-2 ms-auto ms-lg-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse order-1 order-lg-1 flex-lg-grow-1" id="navbarNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-3 text-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-medium " href="#">All Today's Deals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-medium" href="#">Gift Card Registry & Gifting</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-4 gap-lg-5 mt-3 mt-lg-0">
+                    <div class="input-group" style="width: 200px;">
+                        <input type="text" class="form-control" id="search-input" placeholder="Search products...">
+                        <button class="btn btn-outline-secondary" type="button" id="search-btn">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                    <a href="#" class="text-dark fs-5"><i class="bi bi-person-circle"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    
+    <!-- this is the code that is working on all carosels in the page no forget ooo  -->
+<div id="mainBanner" class="carousel slide" data-bs-ride="carousel" >
+
+  <!-- indicators -->
+  <div class="carousel-indicators">
+
+    <button type="button"
+            data-bs-target="#mainBanner"
+            data-bs-slide-to="0"
+            class="active bg-dark" >
+    </button>
+
+    <button type="button"
+            data-bs-target="#mainBanner"
+            data-bs-slide-to="1"
+            class="bg-dark">
+    </button>
+
+    <button type="button"
+            data-bs-target="#mainBanner"
+            data-bs-slide-to="2"
+            class="bg-dark">
+    </button>
+
+  </div>
+
+  <div class="carousel-inner">
+
+    <!-- SLIDE 1 -->
+    <div class="carousel-item active">
+
+      <div class="container">
+
+        <div class="row align-items-center banner-content">
+
+          <!-- LEFT -->
+          <div class="col-lg-6 banner-text">
+
+            <h1>
+              SHOP COMPUTERS <br>
+              & ACCESSORIES
+            </h1>
+
+            <p>
+              Shop laptop, desktop, monitors, tablets,
+              PC gaming hard drives accessories and more
+            </p>
+
+            <button class="btn btn-lg mt-3">
+              View More
+            </button>
+
+          </div>
+
+          <!-- RIGHT -->
+                 <div class="col-lg-6 text-center banner-image position-relative">
+
+  <img
+    src="./images/ISABELRONDIN___Perfil_social-removebg-preview (1).png"
+    class="img-fluid"
+    alt=""
+  >
+
+  <!-- OVERLAY BOX -->
+  <div class="product-badge text-start text-white p-3">
+
+    <div class="fw-bold">Xbox Series X|S Wireless Controller - Carbon Black</div>
+
+    <div class="text-warning">
+      ⭐⭐⭐⭐⭐ <span class="text-white">1511 reviews</span>
+    </div>
+
+    <div class="fw-bold mt-1">
+      Price: <span class="text-warning">$2225.00</span>
+    </div>
+
+  </div>
+
+</div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="carousel-item">
+
+      <div class="container">
+
+        <div class="row align-items-center banner-content">
+
+          <div class="col-lg-6 banner-text">
+
+            <h1>
+              NEW GAMING <br>
+              COLLECTION
+            </h1>
+
+            <p>
+              Explore premium gaming accessories,
+              keyboards, mouse and powerful setups
+            </p>
+
+            <button class="btn  btn-lg mt-3">
+              Shop Now
+            </button>
+
+          </div>
+
+                 <div class="col-lg-6 text-center banner-image position-relative">
+
+  <img
+    src="./images/FIYAPOO_Casque_VR_3D_pour_Smartphone__3D_Lunettes_de_Réalité_Virtuelle__HD_VR_pour_Films___Jeux__Compatible_avec_la_Plupart_des_Smartphones__4_7-6_7-removebg-preview (1).png"
+    class="img-fluid"
+    alt=""
+  >
+
+  <!-- OVERLAY BOX -->
+  <div class="product-badge text-start text-white p-3">
+
+    <div class="fw-bold">FIYAPOO Casque VR</div>
+
+    <div class="text-warning">
+      ⭐⭐⭐⭐ <span class="text-white">1214 reviews</span>
+    </div>
+
+    <div class="fw-bold mt-1">
+      Price: <span class="text-warning">$1125.00</span>
+    </div>
+
+  </div>
+
+</div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class="carousel-item">
+
+      <div class="container">
+
+        <div class="row align-items-center banner-content">
+
+          <div class="col-lg-6 banner-text">
+
+            <h1>
+              DAMALIS DELIVERS <br>
+              TO YOU 
+            </h1>
+
+            <p>
+              Worldwide shipping we ship to over 100 countries and <br>
+              regions right to your doorstep.
+            </p>
+
+            <button class="btn  btn-lg mt-3">
+              Discover
+            </button>
+
+          </div>
+        <div class="col-lg-6 text-center banner-image position-relative">
+
+  <img
+    src="./images/woman.png"
+    class="img-fluid"
+    alt=""
+  >
+
+  <!-- OVERLAY BOX -->
+  <div class="product-badge text-start text-white p-3">
+
+    <div class="fw-bold">WOMEN SUIT 4 PIECES</div>
+
+    <div class="text-warning">
+      ⭐⭐⭐⭐⭐ <span class="text-white">1324 reviews</span>
+    </div>
+
+    <div class="fw-bold mt-1">
+      Price: <span class="text-warning">$1125.00</span>
+    </div>
+
+  </div>
+
+</div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- PREV BUTTON -->
+  <button class="carousel-control-prev"
+          type="button"
+          data-bs-target="#mainBanner"
+          data-bs-slide="prev">
+
+    <span class="carousel-control-prev-icon"></span>
+
+  </button>
+
+  <!-- NEXT BUTTON -->
+  <button class="carousel-control-next "
+          type="button"
+          data-bs-target="#mainBanner"
+          data-bs-slide="next">
+
+    <span class="carousel-control-next-icon"></span>
+
+  </button>
+
+</div>
+
+ 
+<!-- Horizontal Live Feed section -->
+    <div id="feed-container">
+        <div id="feed"></div>
+    </div>
+
+
+
+
+
+
+
+<!-- products sections displayed dynamically using js -->
+
+    <section class="container py-5">
+        <h2 class="mb-4">Featured Gadgets</h2>
+        <div class="row g-3" id="product-grid"></div>
+    </section>
+
+
+
+
+
+<!-- Full Cart Page -->
+<div id="cart-page" class="cart-page d-none">
+    <div class="container py-5">
+        <div class="d-flex align-items-center gap-3 mb-4">
+            <button id="back-to-shop" class="btn btn-outline-secondary">
+                <i class="bi bi-arrow-left"></i> Back to Shop
+            </button>
+            <h2 class="mb-0">Shopping Cart</h2>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Cart Items -->
+            <div class="col-lg-8">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <div id="cart-items-container">
+                            <p class="text-muted text-center py-5">Your cart is empty</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="col-lg-4">
+                <div class="card shadow-sm sticky-top" style="top: 100px;">
+                    <div class="card-body">
+                        <h5 class="card-title mb-4">Order Summary</h5>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">$0.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span>Tax (10%):</span>
+                            <span id="tax">$0.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3">
+                            <span>Shipping:</span>
+                            <span id="shipping">$0.00</span>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between fs-5 fw-bold mb-4">
+                            <span>Total to Pay:</span>
+                            <span id="total-amount">$0.00</span>
+                        </div>
+                        <button class="btn btn-primary w-100 btn-lg" id="checkout-page-btn">
+                            Proceed to Checkout
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<!-- news letter section  -->
+    <section class="bg-light newsletter-section">
+        <div class="container py-5">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-6 newsletter-copy fade-up">
+                    <h1 class="mb-4">Subscribe to our Newsletter</h1>
+                    <p class="mb-4">Get the latest updates on new products and upcoming sales, curated deals, and early access to promotions.</p>
+                    <div class="input-group newsletter-input-group">
+                        <input type="email" class="form-control" id="newsletter-email" placeholder="Enter your email">
+                        <button class="btn btn-primary" id="subscribe-btn">Subscribe</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 newsletter-image text-center fade-up delay-1">
+                    <img class="img-fluid rounded shadow-lg" src="./images/girl.jpg" alt="Newsletter Illustration">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    
+<!-- fotter section   -->
+    <footer class="bg-dark text-white text-center py-4">
+        <p class="mb-0">&copy; 2026 DamalisStore. All rights reserved.</p>
+        <div class="mt-2">
+            <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+        </div>
+    </footer>
+
+<script src="./index.js"></script>
+
+</body>
+</html>
